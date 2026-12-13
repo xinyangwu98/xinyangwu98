@@ -18,7 +18,7 @@ Collaborative project during my research period at the Advanced Machine Learning
 ## Research Experience
 
 - Wuhan University — PhD research in Industrial Economics.
-- School of Computing, National University of Singapore — Visiting Scholar.
+- School of Computing, National University of Singapore — Visiting Student.
 - Advanced Machine Learning Lab, City University of Hong Kong — Research period involving collaborative work on LLM-based skill extraction.
 
 ## Contact
